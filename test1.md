@@ -5,8 +5,9 @@ opniz CLIは[opniz Arduino Library](https://github.com/miso-develop/opniz-arduin
 
 M5Stack、M5Stick-C、M5ATOM、ESP32をサポートしています。  
 
-<img src="https://user-images.githubusercontent.com/22117028/148371155-569e2ae3-7655-4c5c-a38f-4d13dd1ada4b.gif" width="640">
-
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/22117028/148371155-569e2ae3-7655-4c5c-a38f-4d13dd1ada4b.gif" width="640">
+</div>
 
 
 ## インストール方法
